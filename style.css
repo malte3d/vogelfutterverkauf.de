@@ -1,0 +1,93 @@
+html, body {
+    font-family: Arial, Helvetica, sans-serif;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.content {
+    width: 100%;
+    min-height: 100%;
+    background-color: #ffffff;
+}
+
+.logo {
+    max-width: 20%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    margin: auto;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 479px){ 
+    .logo {
+        max-width: 50% !important;
+    }
+ }
+
+@media only screen and (min-width: 480px) and (max-width: 767px){ 
+    .logo {
+        max-width: 40% !important;
+    }
+ }
+
+@media only screen and (min-width: 768px) and (max-width: 1024px){ 
+    .logo {
+        max-width: 30% !important;
+    }
+ }
+
+@media only screen and (min-width: 1025px){ 
+    .logo {
+        max-width: 20% !important;
+    }
+ }
+
+.social-links {
+    position: absolute;
+    left: 50%;
+    bottom: 15px;
+    transform: translate(-50%, -50%);
+    margin: 0 auto;
+  }
+
+.social-links a {
+    color: #b1ce57;
+    text-decoration: none;
+    margin: 1rem;
+}
+.social-links a:hover, .social-links a:active {
+    color: #7f9d26;
+}
+
+.pulse {
+    animation-name: pulse-animation;
+    animation-duration: 7s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes pulse-animation {
+    0% {
+        transform: scale(0.9);
+    }
+
+    25% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(0.9);
+    }
+
+    75% {
+        transform: scale(0.95);
+    }
+
+    100% {
+        transform: scale(0.9);
+    }
+}
